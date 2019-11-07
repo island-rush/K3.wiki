@@ -1,3 +1,3 @@
-Welcome to the K3 wiki!
+Welcome to the K3 wiki!!
 
 This site is currently under construction...
