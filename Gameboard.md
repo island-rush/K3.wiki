@@ -4,10 +4,9 @@
 * This web-page serves as the tool for interacting with the game. It has several key components.
   * [Main Map](https://github.com/island-rush/K3/wiki/Gameboard#main-map)
     * Displays Terrain (Land or Sea)
-    * Select locations & respective units
-    * Plan routes for units
-    * Pop ups with news & other information
-    * Symbols indicating unit types, objectives, and places of interest
+    * Select locations
+    * Pop Ups
+    * Special Symbols
   * [Zoom Box](https://github.com/island-rush/K3/wiki/Gameboard#zoom-box)
     * Shows units on selected location
   * [Side Bar](https://github.com/island-rush/K3/wiki/Gameboard#side-bar)
@@ -20,26 +19,34 @@
     * Undo Last Selection in Plan
     * Action Button
     * Confirm Plan
-    * Move to Next Phase (Farthest Right)
+    * Next Phase Button
 
 ## Main Map
 
 * Islands
-  * Each island gives the owner reinforcement points for owning it. Hover a mouse over each island to see how much it is worth.
-* Dragging and Dropping
-  * Drag and Drop pieces on the board one space at a time to move them. Double click a position (or piece) to see available moves. Note that most positions on an island are all adjacent to the surrounding water.
-* Popping
-  * Islands can be 'opened' or 'popped' by clicking them or by dragging and holding a piece over them. Pieces can also be 'popped' in the same way.
-* Symbols
-  * A yellow triangle indicates that a position acts as an airfield. Aircraft must end their turn on an airfield or carrier controlled by their team.
-  * A red square indicates a land based sea missile site. Only these missiles can occupy the spots. The island must be owned by the team in order to place missiles there, any missiles already there will change ownership when the island changes ownership.
-  * There is a coordinate grid that outlines the entire map. Please use this when referencing the game during class.
+  * Each island gives the owner reinforcement points for owning it. 
+  * Hover a mouse over each island to see how much it is worth.
+* Select Locations
+  * Click on the desired location to view stationed pieces
+  * Once a plan has been started for a piece, select adjacent locations for it to move
+* Pop Ups
+  * News, the shop, inventory, and other functions of the game will be shown as pop ups over the main gameboard
+* Symbols 
+
+Symbol|Meaning|Properties
+------|-------|----------
+Yellow Diamond|Airfield|Aircraft must end their turn on an airfield or carrier controlled by their team.
+Star|Flag/Capture Point|Color determined by control (Black = Neutral)
+Purple Explosion|Missle Location|Must be owned by the team in order to place missiles there. Built missiles will change ownership.
+Triangles|Air Pieces|Indicates air pieces are located at that location. Color is determined by team.
+Squares|Land Pieces|Indicates land pieces are located at that location. Color is determined by team.
+
+## Zoom Box
+* Here each piece on a selected location is visible.
+* Hover the mouse over each to see the cost and moves.
+* Click a piece to select it in order to see/make its plan.
 
 ## Side Bar
-* The top of the sidebar contains information about your logged in session.
-  * Section Number
-  * Teacher Last Name
-  * Team Color
 ### Reinforcement Shop
 * Here each piece is available for purchase with reinforcement points.
   * Hover the mouse over each to see the cost and moves.
@@ -56,11 +63,16 @@
   * HWP indicates Hybrid Warfare Points. These are earned by capturing islands.
 
 ## Bottom Bar
+### Start Plan
+* Once a piece is selected this can be used to make its plan
+### Cancel Plan
+* Cancels a previously made plan for the selected piece
+### Undo Last Selection in Plan
+* Undoes the last position selected while marking the locations for the plan
 ### Action Button
 * This button can be pressed during Combat phase to start a battle between pieces.
 * This can also be pressed during Hybrid Warfare phase to open the Hybrid Warfare menu.
-### User Feedback
-* This is a text only feedback about each action that is taken by the user.
-  * It will often display error messages when actions are mistakenly taken at wrong phases.
+### Confirm Plan
+* Confirms the plan after it's been started
 ### Next Phase Button
 * Click this button to end the phase. A popup will appear to confirm.
