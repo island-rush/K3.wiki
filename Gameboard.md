@@ -1,4 +1,4 @@
-![FullGameboard](https://github.com/island-rush/Images/blob/master/K3/FullGameboard.PNG)
+![FullGameboard](https://github.com/island-rush/Images/blob/master/K3/fullGameboard.PNG)
 
 # Island Rush Gameboard
 * This web-page serves as the tool for interacting with the game. It has several key components.
