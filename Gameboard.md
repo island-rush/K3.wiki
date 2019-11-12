@@ -3,18 +3,24 @@
 # Island Rush Gameboard
 * This web-page serves as the tool for interacting with the game. It has several key components.
   * [Main Map](https://github.com/island-rush/K3/wiki/Gameboard#main-map)
-    * Islands
-    * Dragging and Dropping
-    * Popping
-    * Symbols
+    * Displays Terrain (Land or Sea)
+    * Select locations & respective units
+    * Plan routes for units
+    * Pop ups with news & other information
+    * Symbols indicating unit types, objectives, and places of interest
+  * [Zoom Box](https://github.com/island-rush/K3/wiki/Gameboard#zoom-box)
+    * Shows units on selected location
   * [Side Bar](https://github.com/island-rush/K3/wiki/Gameboard#side-bar)
     * Reinforcement Shop
     * Inventory
     * Game Info
   * [Bottom Bar](https://github.com/island-rush/K3/wiki/Gameboard#bottom-bar)
+    * Start Plan
+    * Cancel Plan
+    * Undo Last Selection in Plan
     * Action Button
-    * User Feedback
-    * Next Phase Button
+    * Confirm Plan
+    * Move to Next Phase (Farthest Right)
 
 ## Main Map
 
