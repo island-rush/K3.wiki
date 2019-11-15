@@ -36,6 +36,3 @@ Land is capturable only when land assets of only one team are present in the lan
 
 ## Bombardment (Destroyer)
 This can only be used with a destroyer by dragging the piece onto land as if it were moving onto land. This ability can only be used if the destroyer is on a coastal hex, and upon its use it will cease destroyer movement once bombardment is complete.
-
-### Round Recap
-This phase has no real gameplay involved. It is used to take screenshots of the map, and to take notes of current status of the game.
