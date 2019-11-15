@@ -25,11 +25,21 @@ Troops: Each component commander places all of their newly bought troops on capi
 
 Radars: Only unit that can be placed on any hex of any island that you currently control. Radars are placed by the JFACC. 
 
-### Movement
+## Movement
 Click on the hex that has the unit you wish to move. Now click on the piece in the bottom left hand corner window where it is shown. Now click on the highlighted hexes around your unit to plan the path your unit will take. Repeat this process for all pieces you wish to move.
 
+## Fuel
+Both movement and game rounds depletes fuel by one. A game round with no movement uses one fuel to simulate loitering. Movement also costs one fuel to add to the fuel consumption because moving has a greater consumption rate that just loitering in a hex.
 
-### Hybrid Warfare
+## Capturing land
+Land is capturable only when land assets of only one team are present in the land space. Neither air or sea are able 
+
+## Bombardment (Destroyer)
+This can only be used with a destroyer by dragging the piece onto land as if it were moving onto land. This ability can only be used if the destroyer is on a coastal hex, and upon its use it will cease destroyer movement once bombardment is complete.
+
+
+
+## Hybrid Warfare
 This phase gives teams the option to use their hybrid points from capturing islands. All hybrid warfare options take immediate effect and last as long as their individual selection reads. Please see “Hybrid Warfare” section for further details. This phase will take no more than 2 minutes. Final hybrid warfare selection is the responsibility of the Combatant Commander.
 
 Zuun will follow with the same turn sequence followed by Vesterland again and so on. Each defending team is responsible for making sure the opposing team is staying within the time limit.
