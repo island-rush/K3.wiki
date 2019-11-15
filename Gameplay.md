@@ -37,21 +37,5 @@ Land is capturable only when land assets of only one team are present in the lan
 ## Bombardment (Destroyer)
 This can only be used with a destroyer by dragging the piece onto land as if it were moving onto land. This ability can only be used if the destroyer is on a coastal hex, and upon its use it will cease destroyer movement once bombardment is complete.
 
-
-
-## Hybrid Warfare
-This phase gives teams the option to use their hybrid points from capturing islands. All hybrid warfare options take immediate effect and last as long as their individual selection reads. Please see “Hybrid Warfare” section for further details. This phase will take no more than 2 minutes. Final hybrid warfare selection is the responsibility of the Combatant Commander.
-
-Zuun will follow with the same turn sequence followed by Vesterland again and so on. Each defending team is responsible for making sure the opposing team is staying within the time limit.
-
-Hybrid Warfare This is the non-conventional warfare portion of the game. The following are options for the Combatant Commander to choose how to spend their hybrid warfare (HW) points. HW points are earned by capturing islands, 1 point per island capture. Teams may spend all, some, or none of the points in their bank. Points carry over between turns. Note: Purchasing an option immediately makes it go into effect.
-
-Cyber: Air Traffic Control Scramble – 3 points: This cyber-attack causes an enemy airfield to be shut down for the following turn. Teams will choose a specific airfield anywhere on the map to shut down. Aircraft stationed on that airfield may not takeoff or move for the entire enemy team’s turn. No aircraft shall be newly stationed to affected airfield. Bank Drain – 4 points: This cyber-attack causes the value of an enemy island to count toward your reinforcement point total for the next two turns . Additionally, the same island will NOT count toward the reinforcement total of the opposing team. Note: Teams may choose any island regardless of location, (Exception: Capital islands cannot be chosen for this type of attack).
-
-Space: Advanced Remote Sensing- 8 points: A new satellite has found a way to temporarily shorten all logistical routes. For their next turn, all of a team’s units gain +1 movement points, (i.e. an infantry units movement moves from 1 to 2).
-Rods from God - 6 points: New satellite technology allows for kinetic effects from space! A team may choose one unit of any kind anywhere on the map to target. This unit is instantly destroyed and removed from the board without a defense bonus. Note: Any units inside or stationed on targeted units shall be destroyed as well (Example: If an aircraft carrier is targeted, any fighters stationed on it are also destroyed).
-
-Nuclear:
-Note: Humanitarian aid becomes unavailable for any team that uses nuclear power for the following 3 turns Goldeneye – 10 points: A high altitude burst Intercontinental Ballistic Missile (ICBM) detonation produces an electromagnetic pulse over all enemy aircraft on the map. This freezes all enemy aircraft for their next turn. No aircraft shall take off from their airfields or shall be called in for reinforcements for that turn. Nuclear Strike – 12 points: An ICBM ground burst strike destroys an island. Any units stationed on or in the sea zones adjacent to the target island will be immediately destroyed. This island will suffer from nuclear fallout and shall not be used in any capacity for the remainder of the game. Sea zones surrounding the island can be used normally in following turns. Any news alerts no longer apply to the targeted island. Additionally, no team can collect reinforcement or hybrid points from this island. This does not affect any points not spent from previous turns. (Note: Nuclear Strike cannot be used on capital islands.)
 ### Round Recap
 This phase has no real gameplay involved. It is used to take screenshots of the map, and to take notes of current status of the game.
