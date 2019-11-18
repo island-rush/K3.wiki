@@ -128,6 +128,42 @@ surface combatants
   * Capabilities/Rules: generally defenseless cargo ship capable of carrying  a maximum of 3 infantry, or 2 infantry and 1 vehicle unit (tank, convoy, artillery, SAM, or helicopter)
 
 ## SOF Assets
+These units are composed of 12 man teams composed of highly trained operators as well as their supporting aircraft. These units can be air-dropped over land via the C-130 and are used for sabotage, airfield seizure, and are much harder to detect than typical infantry units.
+
+* MC-12
+  * Description: twin engine ISR platform capable of detecting the majority of ground units
+  * Cost: 11
+  * Movement: 4
+  * Fuel: 12
+  * Capabilities/Rules: Refuelable by tanker, and airfield, Non-combat unit
+* C-130
+  * Description: Tactical airlift unit
+  * Cost: 12
+  * Movement: 7
+  * Fuel: 14
+  * Capabilities/Rules: Non-combat cargo unit (cargo: 1 SOF team only), only aircraft that can perform airdrop (deploy units without landing on airfield). Refuelable by tanker and airfield.
+* SOF Team
+  * Description: Military units trained to conduct special operations (12 man team) 
+  * Cost: 7
+  * Movement: 1 
+  * Capabilities/Rules: Difficult to detect unit because of size. Specializes in SAM site destruction. Not intended for direct action, capable of seizing enemy airfields and destroying aircraft on said airfield. When seizing an enemy airfield: if there are no units on the airfield it is immediately captured and can be used by capturing team only, if there are only aircraft occupying airfield hex they are immediately destroyed by SOF team sabotage and the airfield is subsequently captured, if there are any ground units in airfield hex they detect SOF and sound alarm to all units SOF team must engage all ground and air units in combat in order to capture airfield. 
+
+## Specialty Groups
+
+ Functional military units are regularly grouped into specialized units based on their mission.  In reality, the combined capability of these units is greater than the sum of its parts.  The following units will receive an additional +1 to their combat value if they participate in combat together:
+
+* Armored Brigade Combat Team (Armored BCT): 
+  * Two infantry units, one tank battalion, one convoy, one artillery battery. 
+
+* Marine Expeditionary Unit (MEU): 
+  * Three marine infantry units, one helicopter squadron, one artillery battery.
+
+* Carrier Strike Group (CSG): 
+  * One Aircraft Carrier, One fighter squadron, two destroyers, one submarine
+
+
+Note: Additional units in the same zone that are not included in the grouping do not receive the combat bonus.  Example: If there is the units that make up a CSG in a hex and an additional submarine is also located in the hex, the additional submarine will not receive the increase in combat value.  
+
 
 
 
