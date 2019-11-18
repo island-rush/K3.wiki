@@ -1,5 +1,6 @@
 # Assets
-These encompass conventional units from all four functional components of the U.S. military. Each functional component is controlled by its respective commander(see commander roles for more details) and together they are under the command of the COCOM who is responsible for executing the joint fight.	
+These encompass conventional units from all four functional components of the U.S. military. Each functional component is controlled by its respective commander(see commander roles for more details) and together they are under the command of the COCOM who is responsible for executing the joint fight.
+Assets include : [Air Assets](https://github.com/island-rush/K3/wiki/Units#Air-Assets), [Land Assets](https://github.com/island-rush/K3/wiki/Units#Land-Assets), [Maritime Assets](https://github.com/island-rush/K3/wiki/Units#Maritime-Assets), [SOF Assets](https://github.com/island-rush/K3/wiki/Units#SOF-Assets), [Speciality Groups](https://github.com/island-rush/K3/wiki/Units#Specialty-Groups).
 
 ## Air Assets
 These consist of air to air, air to ground, and air ISR capable units controlled by the JFACC. These units can go over land and water and are limited by both range and fuel consumption which can be augmented by in air refueling and friendly air bases. Air assets CANNOT capture land by itself.
