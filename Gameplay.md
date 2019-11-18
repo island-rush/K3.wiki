@@ -1,5 +1,5 @@
 # Overall Gameplay 
-Gameplay is made of alternating turns. Each turn has 5 phases which includes [News Alert](https://github.com/island-rush/K3/wiki/Gameplay#News-Alert), [Buy Reinforcements](https://github.com/island-rush/K3/wiki/Gameplay#Buy-Reinforcements), [Combat Planning](https://github.com/island-rush/K3/wiki/Gameplay#Combat-planning), [Executing the plan](https://github.com/island-rush/K3/wiki/Gameplay#Executing-the-plan), [Place Reinforcements](https://github.com/island-rush/K3/wiki/Gameplay#Place-Reinforcements). The first team to go is the blue team.
+Gameplay is made of alternating turns and includes other rules. Each turn has 5 phases which includes [News Alert](https://github.com/island-rush/K3/wiki/Gameplay#News-Alert), [Buy Reinforcements](https://github.com/island-rush/K3/wiki/Gameplay#Buy-Reinforcements), [Combat Planning](https://github.com/island-rush/K3/wiki/Gameplay#Combat-planning), [Executing the plan](https://github.com/island-rush/K3/wiki/Gameplay#Executing-the-plan), [Place Reinforcements](https://github.com/island-rush/K3/wiki/Gameplay#Place-Reinforcements). The first team to go is the blue team.
 
 ## Phases
 When each phase is done, click the next phase button.
@@ -36,3 +36,6 @@ Land is capturable only when land assets of only one team are present in the lan
 
 ## Bombardment (Destroyer)
 This can only be used with a destroyer by dragging the piece onto land as if it were moving onto land. This ability can only be used if the destroyer is on a coastal hex, and upon its use it will cease destroyer movement once bombardment is complete.
+
+# Victory Conditions 
+Capture all command posts on enemy islands. This removes all enemy forces from the area, preventing them from maintaining their standing as a regional power and preventing the spread of that country’s ideals. 
