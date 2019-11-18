@@ -1,5 +1,5 @@
 # Overall Gameplay 
-Gameplay is made of alternating turns. Each turn has 7 phases. The first team to go is the blue team.
+Gameplay is made of alternating turns. Each turn has 7 phases which includes [News Alert](https://github.com/island-rush/K3/wiki/Gameplay#News-Alert), [Buy Reinforcements](https://github.com/island-rush/K3/wiki/Gameplay#Buy-Reinforcements), [Combat Planning](https://github.com/island-rush/K3/wiki/Gameplay#Combat-planning), [Executing the plan](https://github.com/island-rush/K3/wiki/Gameplay#Executing-the-plan), [Place Reinforcements](https://github.com/island-rush/K3/wiki/Gameplay#Place-Reinforcements). The first team to go is the blue team.
 
 ## Phases
 When each phase is done, click the next phase button.
