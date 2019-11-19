@@ -17,7 +17,7 @@ Adding to the complexity, Keoni, an island nation due north of Eagle Island, has
  
 Züün remains a strong supporter of Keoni but is concerned of Vestrland’s proximity to the uranium-rich island. Vestrland, meanwhile, is growing more concerned by Züün’s proximity to Montaville and the HR Republic and its recent naval blockades of the trade routes between the two nations. As tensions mount, it appears more likely that Züün and Vestrland will send reinforcements from their mainlands to the region. With each military superpower holding a single large island body in the South Züün Sea, their ability to influence operations in the region is largely dependent on their territorial control.
  
-# Perspectives
+# Objectives
 * Vestrland’s worry is that Züün is maneuvering to capture Vestrland’s stronghold on the west coast of Eagle Island. In doing so, Züün will be able to cut Eagle Island off from all external support and will effectively control the entire South Züün Sea by eliminating the lone threat of Zuun within Eagle in the region. **Vestrland sees Züün as a regional threat to economic stability that must be contained.**
 * Züün worries that Vestrland aims to capture the islands in the area and secure Züünport, Züün’s major staging area on Dragon Island. **Züün’s views Vestrland as a peer adversary with expansionist and imperialistic tendencies that wishes to control an area for its personal economic and territorial gain.**
  
