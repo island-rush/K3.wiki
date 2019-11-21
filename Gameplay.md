@@ -10,14 +10,21 @@ Teams will start the first phase of their turn, and they will receive a “News 
 
 
 ### Buy Reinforcements
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/purchase.png)
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/purchase1.png)
 Buying units for all component commanders is controlled by COCOM and he/she has the choice of taking input from the component commanders on what to purchase. Capabilities are bought and controlled by the COCOM. To buy units click on the shop to bring the shop menu up. Both units and capabilities will be shown to click in order to purchase. Once selected the units will move into the shopping cart for units and capabilities. If you want to undo a purchase, simply select the unit from the shopping cart and it will disappear. If you would like to start over, you are able to clear the shopping cart completely and begin purchasing again. There is a points limitation on how many units are able for purchase, and you are not allowed to go in debt to purchase units. Once satisfied with the units you would like to purchase, click on confirm purchase and once this happens your points will be subtracted from your total. 
 
 
 ### Combat planning
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/planning.png)
 
 Planning to move or to use capabilities is controlled by the component commanders. For how to move, see Movement. Click on inventory, select a capability and the hex which you would like to use it on. Be aware that some capabilities are going to happen immediately and other capabilities will occur during the execute round. One round consists of planning, execution, any battles that occur and any refueling that takes place. 
 
 ### Executing the plan
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/battle.png)
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/battle1.png)
+
+
 During this portion of the round the player will have one of two windows pop up. A battle zone pop up or a refueling pop up will allow the player to choose which pieces attack with. During this portion of the round players will only be prompted to select pieces during a battle if a battle happens due to engagement with the enemy. Battles are over when the opposing side has no more forces to fight with. During refueling the players are able to select which tanker they would like to refuel other aircraft.
 
 
