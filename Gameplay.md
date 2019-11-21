@@ -5,7 +5,7 @@ Gameplay is made of alternating turns and includes other rules. Each turn has 5 
 When each phase is done, click the next phase button.
 
 ### News Alert
-![](https://github.com/island-rush/Images/blob/master/K3/newsalert.PNG)
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/newsalert.png)
 Teams will start the first phase of their turn, and they will receive a “News Alert” to start the turn. This provides information on in-game events.  News Alerts may have large, little, or no impact on in-game activities for either side.  Each alert must be acknowledged by the COCOM(main commander). COCOM clicks to respond to the news alert.
 
 
