@@ -13,8 +13,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
   * Movement: 6
   * Capabilities/Rules: Air refuelable from tanker or airfields
 
-* Stealth Bomber Squadron
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100"> 
+* Stealth Bomber Squadron<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100"> 
   * Description: Low radar cross section, ranged attack unit, minimal defensive capabilities
   * Cost: 21
   * Fuel: 12
@@ -52,8 +51,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
   * Movement: 7
   * Capabilities/Rules: Air refuelable by tanker or Air Field
 
-* Radar Station
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"> 
+* Radar Station<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"> 
   * Description: Fixed ground station capable of detecting land and air units.
   * Cost: 20
   * Movement: 0
@@ -80,29 +78,25 @@ These consist of all units that walk, roll, or roter across the land. These unit
   * Movement: 2
   * Capabilities/Rules: none 
 
-* Tank Company
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tank.png" alt="TransportPiece" height="100" width="100"> 
+* Tank Company<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tank.png" alt="TransportPiece" height="100" width="100"> 
   * Description: Armored attack vehicles
   * Cost: 8
   * Movement: 1
   * Capabilities/Rules: none
 
-* Artillery Battery 
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/artillery.png" alt="TransportPiece" height="100" width="100"> 
+* Artillery Battery <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/artillery.png" alt="TransportPiece" height="100" width="100"> 
   * Description: Mobile indirect fire support vehicles
   * Cost: 8
   * Movement: 1
   * Capabilities/Rules: Supports Army infantry units (see Army Infantry unit)
 
-* SAM Site
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/sam.png" alt="TransportPiece" height="100" width="100">
+* SAM Site<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/sam.png" alt="TransportPiece" height="100" width="100">
   * Description: Anti access area denial for airborne units
   * Cost: 9
   * Movement: 1
   * Capabilities/Rules: SAM Range based on the visibility matrix. When A/C move through the range they are attacked until the A/C are destroyed or out of the SAM range.
 
-* Attack Helicopter 
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/attackHeli.png" alt="TransportPiece" height="100" width="100">} 
+* Attack Helicopter <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/attackHeli.png" alt="TransportPiece" height="100" width="100">} 
   * Description: Heavily armored close air support 
   * Cost: 11
   * Fuel: 3
@@ -112,30 +106,26 @@ These consist of all units that walk, roll, or roter across the land. These unit
 ## Maritime Assets
 These consist of all units that float on water or submerge under it. These units are responsible for transporting land units, supporting land or air units, or facilitating floating landing strips for aircraft. 
 
-* Destroyer
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/destroyer.png" alt="TransportPiece" height="100" width="100"> 
+* Destroyer<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/destroyer.png" alt="TransportPiece" height="100" width="100"> 
   * Description:  Fast Maneuverable Long endurance warship intended to escort larger vessels in a fleet
   * Cost: 18
   * Movement: 2
   * Capabilities/Rules:  Only vessel that is able to detect submarine units, only unit capable of land bombardment (only able to bombard land units which are on coastal hexes)(according to attack matrix and is the bombardment killing both sides if land assets of both sides present? Not able to move after bombardment)
 
-* Aircraft Carrier
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/aircraftCarrier.png" alt="TransportPiece" height="100" width="100"> 
+* Aircraft Carrier<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/aircraftCarrier.png" alt="TransportPiece" height="100" width="100"> 
   * Description: a warship that serves as a seagoing airbase, equipped with a full-length flight deck
   * Cost: 24
   * Movement: 2
   * Capabilities/Rules: seafaring air base which is only able to harbor C130s and stealth fighters. (max capacity: 3 fighters, or 2 fighters and 1 C130, or 1 fighter and 2 C130s, but never 3 C130s, 2 Helicopter at any given time). Any asset that lands on a carrier is automatically refueled.
 
-* Sub
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/submarine.png" alt="TransportPiece" height="100" width="100"> 
+* Sub<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/submarine.png" alt="TransportPiece" height="100" width="100"> 
   * Description: a submarine specifically designed for the purpose of attacking and sinking other submines or 
 surface combatants
   * Cost: 16
   * Movement: 2
   * Capabilities/Rules: only visible via destroyers and other submarines, undetectable by other units and therefore combat is optional with units which have yet to detect it - can choose to pass by
 
-* Transport (Sea)
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/transport.png" alt="TransportPiece" height="100" width="100"> 
+* Transport (Sea)<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/transport.png" alt="TransportPiece" height="100" width="100"> 
   * Description: a large, medium-speed roll-on/roll-off (LSMR) cargo ship specifically built to move military cargo
   * Cost: 10
   * Movement: 2
@@ -144,22 +134,19 @@ surface combatants
 ## SOF Assets
 These units are composed of 12 man teams composed of highly trained operators as well as their supporting aircraft. These units can be air-dropped over land via the C-130 and are used for sabotage, airfield seizure, and are much harder to detect than typical infantry units.
 
-* MC-12
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/mc12.png" alt="TransportPiece" height="100" width="100">
+* MC-12<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/mc12.png" alt="TransportPiece" height="100" width="100">
   * Description: twin engine ISR platform capable of detecting the majority of ground units
   * Cost: 11
   * Movement: 4
   * Fuel: 12
   * Capabilities/Rules: Refuelable by tanker, and airfield, Non-combat unit
-* C-130
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/c130.png" alt="TransportPiece" height="100" width="100"> 
+* C-130<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/c130.png" alt="TransportPiece" height="100" width="100"> 
   * Description: Tactical airlift unit
   * Cost: 12
   * Movement: 7
   * Fuel: 14
   * Capabilities/Rules: Non-combat cargo unit (cargo: 1 SOF team only), only aircraft that can perform airdrop (deploy units without landing on airfield). Refuelable by tanker and airfield.
-* SOF Team
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/sofTeam.png" alt="TransportPiece" height="100" width="100"> 
+* SOF Team<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/sofTeam.png" alt="TransportPiece" height="100" width="100"> 
   * Description: Military units trained to conduct special operations (12 man team) 
   * Cost: 7
   * Movement: 1 
