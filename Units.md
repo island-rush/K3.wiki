@@ -6,9 +6,7 @@ Assets include : [Air Assets](https://github.com/island-rush/K3/wiki/Units#Air-A
 These consist of air to air, air to ground, and air ISR capable units controlled by the JFACC. These units can go over land and water and are limited by both range and fuel consumption which can be augmented by in air refueling and friendly air bases. Air assets CANNOT capture land by itself.
 
 * Bomber Squadron
-[[https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png|width=170px, height=170px]]
-![Website Image](https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png){:height = "170px" width = "170px"} 
-
+[[https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png|width=170px, height=170px]]
   * Description: Long range attack unit, minimal defensive capabilities 
   * Cost: 15
   * Fuel: 15
