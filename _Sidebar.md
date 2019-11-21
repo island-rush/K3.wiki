@@ -27,3 +27,12 @@
   * [Victory Conditions](https://github.com/island-rush/K3/wiki/Gameplay#victory-conditions)
 * [Units](https://github.com/island-rush/K3/wiki/units)
   * TODO: Add Links
+* [Capabilities](https://github.com/island-rush/K3/wiki/capabilities)
+  * [Cyber](https://github.com/island-rush/K3/wiki/capabilities#cyber)
+  * [Space](https://github.com/island-rush/K3/wiki/capabilities#space)
+  * [Nuclear](https://github.com/island-rush/K3/wiki/capabilities#nuclear)
+  * [Humanitarian](https://github.com/island-rush/K3/wiki/capabilities#humanitarian)
+  * [Unconventional](https://github.com/island-rush/K3/wiki/capabilities#unconventional)
+  * [Propaganda](https://github.com/island-rush/K3/wiki/capabilities#propaganda)
+
+ 
