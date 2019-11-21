@@ -34,5 +34,6 @@
   * [Humanitarian](https://github.com/island-rush/K3/wiki/capabilities#humanitarian)
   * [Unconventional](https://github.com/island-rush/K3/wiki/capabilities#unconventional)
   * [Propaganda](https://github.com/island-rush/K3/wiki/capabilities#propaganda)
+  * TODO: add links?
 
  
