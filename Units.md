@@ -96,7 +96,7 @@ These consist of all units that walk, roll, or roter across the land. These unit
   * Movement: 1
   * Capabilities/Rules: SAM Range based on the visibility matrix. When A/C move through the range they are attacked until the A/C are destroyed or out of the SAM range.
 
-* Attack Helicopter <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/attackHeli.png" alt="TransportPiece" height="100" width="100">} 
+* Attack Helicopter <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/attackHeli.png" alt="TransportPiece" height="100" width="100">
   * Description: Heavily armored close air support 
   * Cost: 11
   * Fuel: 3
