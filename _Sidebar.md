@@ -26,6 +26,10 @@
   * [Bombardment](https://github.com/island-rush/K3/wiki/Gameplay#bombardment-destroyer)
   * [Victory Conditions](https://github.com/island-rush/K3/wiki/Gameplay#victory-conditions)
 * [Units](https://github.com/island-rush/K3/wiki/units)
+  * [Air Assets](https://github.com/island-rush/K3/wiki/capabilities#air-assets)
+  * [Land Assets](https://github.com/island-rush/K3/wiki/capabilities#land-assets)
+  * [SOF Assets](https://github.com/island-rush/K3/wiki/capabilities#sof-assets)
+  * [Speciality Assets](https://github.com/island-rush/K3/wiki/capabilities#speciality-groups)
   * TODO: Add Links
 * [Capabilities](https://github.com/island-rush/K3/wiki/capabilities)
   * [Cyber](https://github.com/island-rush/K3/wiki/capabilities#cyber)
