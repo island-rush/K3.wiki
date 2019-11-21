@@ -11,7 +11,6 @@ Teams will start the first phase of their turn, and they will receive a “News 
 
 ### Buy Reinforcements
 ![Website Image](https://github.com/island-rush/Images/blob/master/K3/purchase.png)
-![Website Image](https://github.com/island-rush/Images/blob/master/K3/purchase1.png)
 Buying units for all component commanders is controlled by COCOM and he/she has the choice of taking input from the component commanders on what to purchase. Capabilities are bought and controlled by the COCOM. To buy units click on the shop to bring the shop menu up. Both units and capabilities will be shown to click in order to purchase. Once selected the units will move into the shopping cart for units and capabilities. If you want to undo a purchase, simply select the unit from the shopping cart and it will disappear. If you would like to start over, you are able to clear the shopping cart completely and begin purchasing again. There is a points limitation on how many units are able for purchase, and you are not allowed to go in debt to purchase units. Once satisfied with the units you would like to purchase, click on confirm purchase and once this happens your points will be subtracted from your total. 
 
 
@@ -29,6 +28,8 @@ During this portion of the round the player will have one of two windows pop up.
 
 
 ### Place Reinforcements
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/purchase1.png)
+
 Troops: Each component commander places all of their newly bought troops on capital island territories. Click once on the piece and then click once on the hex that the piece will now occupy. Please note, maritime units must be placed in sea hexes surrounding the capital island.
 
 Radars: Only unit that can be placed on any hex of any island that you currently control. Radars are placed by the JFACC. 
