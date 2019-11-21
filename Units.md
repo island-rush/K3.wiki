@@ -20,7 +20,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
   * Movement: 8
   * Capabilities/Rules: Air refuelable from tanker or airfields
 
-* Stealth Fighter Squadron
+* Stealth Fighter Squadron<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" height="100" width="100">
 
   * Description: Low radar cross section, air dominance fighter 
   * Cost: 18
@@ -28,7 +28,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
   * Movement: 12
   * Capabilities/Rules: Air refuelable by tanker, airfield, or carrier
 
-* Air Refueling Squadron
+* Air Refueling Squadron<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" height="100" width="100">
 
   * Description: Air refueler, no defensive capabilities
   * Cost: 11
@@ -60,19 +60,19 @@ These consist of air to air, air to ground, and air ISR capable units controlled
 ## Land Assets
 These consist of all units that walk, roll, or roter across the land. These units are responsible for capturing and holding all territories as well as defending local infrastructures such as air bases, missile sites, and radar stations.
 
-* Army Infantry Company
+* Army Infantry Company<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/infantry.png" alt="TransportPiece" height="100" width="100">
   * Description: Basic ground unit 
   * Cost: 3
   * Movement: 1
   * Capabilities/Rules: When supported by artillery (when friendly artillery participating in the same attack) attack value +1 against other land assets with a max value of 12. 
 
-* Marine Infantry Company
+* Marine Infantry Company<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/marine.png" alt="TransportPiece" height="100" width="100">
   * Description: Less basic ground unit 
   * Cost: 4
   * Movement: 1
   * Capabilities/Rules: When supported by attack helicopter (when friendly attack helicopter participating in the same attack) attack value +1 against other land assets with a max value of 12
 
-* Light Infantry Vehicle Convoy
+* Light Infantry Vehicle Convoy<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/convoy.png" alt="TransportPiece" height="100" width="100">
   * Description: Light armor attack vehicles 
   * Cost: 7
   * Movement: 2
