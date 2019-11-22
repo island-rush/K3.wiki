@@ -5,57 +5,81 @@ Assets include : [Air Assets](https://github.com/island-rush/K3/wiki/Units#Air-A
 ## Air Assets
 These consist of air to air, air to ground, and air ISR capable units controlled by the JFACC. These units can go over land and water and are limited by both range and fuel consumption which can be augmented by in air refueling and friendly air bases. Air assets CANNOT capture land by itself.
 
-* Bomber Squadron<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" height="100" width="100">
-
-  * Description: Long range attack unit, minimal defensive capabilities 
-  * Cost: 15
-  * Fuel: 15
-  * Movement: 6
-  * Capabilities/Rules: Air refuelable from tanker or airfields
-
-* Stealth Bomber Squadron<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100"> 
-  * Description: Low radar cross section, ranged attack unit, minimal defensive capabilities
-  * Cost: 21
-  * Fuel: 12
-  * Movement: 8
-  * Capabilities/Rules: Air refuelable from tanker or airfields
-
-* Stealth Fighter Squadron<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" height="100" width="100">
-
-  * Description: Low radar cross section, air dominance fighter 
-  * Cost: 18
-  * Fuel: 8
-  * Movement: 12
-  * Capabilities/Rules: Air refuelable by tanker, airfield, or carrier
-
-* Air Refueling Squadron<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" height="100" width="100">
-
-  * Description: Air refueler, no defensive capabilities
-  * Cost: 11
-  * Fuel: 22
-  * Movement: 6
-  * Capabilities/Rules: Refuels all air assets (not including helicopters) using the refuel menu.
-
-* Tactical Airlift Squadron
-  * Description: Troop transport, long range, no defensive capabilities 
-  * Cost: 12
-  * Fuel: 17 
-  * Movement: 7
-  * Capabilities/Rules: Air Refuelable by Tanker or Air Field
-  * Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.  
-
-* Airborne ISR
-  * Description: Aircraft reconnaissance platform, no attack or defense values
-  * Cost: 8
-  * Fuel: 13
-  * Movement: 7
-  * Capabilities/Rules: Air refuelable by tanker or Air Field
-
-* Radar Station<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"> 
-  * Description: Fixed ground station capable of detecting land and air units.
-  * Cost: 20
-  * Movement: 0
-  * Capabilities/Rules: Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Not able to be placed which contains enemy units, regardless of island ownership. Once placed, cannot be relocated or captured. Can be destroyed by enemy units. No Combat capability. Increases visibility of battlespace.
+<table id="airAssetsTable">
+  <tr>
+   <!--When a header is clicked, run the sortTable function, with a parameter, 0 for sorting by names, 1 for sorting by country:-->  
+    <th>Icon</th>
+    <th>Name</th>
+    <th>Cost</th>
+    <th>Fuel</th>
+    <th>Movement</th>
+    <th>Description</th>
+    <th>Capabilities</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Bomber Squadron</td>
+    <td>15</td>
+    <td>15</td>
+    <td>6</td>
+    <td>Long range attack unit, minimal defensive capabilities</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Stealth Bomber Squadron</td>
+    <td>21</td>
+    <td>12</td>
+    <td>8</td>
+    <td>Low radar cross section, ranged attack unit, minimal defensive capabilities</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Stealth Fighter Squadron</td>
+    <td>18</td>
+    <td>8</td>
+    <td>12</td>
+    <td>Low radar cross section, air dominance fighter</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Air Refueling Squadron</td>
+    <td>11</td>
+    <td>22</td>
+    <td>6</td>
+    <td>Air refueler, no defensive capabilities</td>
+    <td>Refuels all air assets (not including helicopters) using the refuel menu.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="400"></td>
+    <td>Tactical Airlift Squadron</td>
+    <td>12</td>
+    <td>17</td>
+    <td>7</td>
+    <td>Troop transport, long range, no defensive capabilities</td>
+    <td>Air refuelable from tanker or airfields. Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="400"></td>
+    <td>ISR</td>
+    <td>8</td>
+    <td>13</td>
+    <td>7</td>
+    <td>Aircraft reconnaissance platform, no attack or defense values</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="400"></td>
+    <td>Radar Station</td>
+    <td>20</td>
+    <td>N/A</td>
+    <td>N/A</td>
+    <td>Fixed ground station capable of detecting land and air units.</td>
+    <td>Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Not able to be placed which contains enemy units, regardless of island ownership. Once placed, cannot be relocated or captured. Can be destroyed by enemy units. No Combat capability. Increases visibility of battlespace.</td>
+  </tr>
+</table>
 
 ## Land Assets
 These consist of all units that walk, roll, or roter across the land. These units are responsible for capturing and holding all territories as well as defending local infrastructures such as air bases, missile sites, and radar stations.
