@@ -5,16 +5,6 @@ Assets include : [Air Assets](https://github.com/island-rush/K3/wiki/Units#Air-A
 ## Air Assets
 These consist of air to air, air to ground, and air ISR capable units controlled by the JFACC. These units can go over land and water and are limited by both range and fuel consumption which can be augmented by in air refueling and friendly air bases. Air assets CANNOT capture land by itself.
 
-  Icon|Name|Cost|Fuel|Movement|Description|Capabilities
-----|----|----|----|--------|-----------|------------
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" height="100" width="100">|Bomber Squadron|15|15|6|Long range attack unit, minimal defensive capabilities|Air refuelable from tanker or airfields
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100">|Stealth Bomber Squadron|21|12|8|Low radar cross section, ranged attack unit, minimal defensive capabilities|Air refuelable from tanker or airfields
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" height="100" width="100">|Stealth Fighter Squadron|18|8|12|Low radar cross section, air dominance fighter|Air refuelable from tanker or airfields
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" height="100" width="100">|Stealth Fighter Squadron|11|22|6|Air refueler, no defensive capabilities|Refuels all air assets (not including helicopters) using the refuel menu.
-<img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="200">|Stealth Fighter Squadron|12|17|7|Troop transport, long range, no defensive capabilities|Air refuelable from tanker or airfields. Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.
-N/A|ISR|8|13|7|Aircraft reconnaissance platform, no attack or defense values|Air refuelable from tanker or airfields
-N/A|Radar Station|20|N/A|N/A|Fixed ground station capable of detecting land and air units.|Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Increases visibility of battlespace.
-
 <table id="airAssetsTable">
   <tr>
    <!--When a header is clicked, run the sortTable function, with a parameter, 0 for sorting by names, 1 for sorting by country:-->  
