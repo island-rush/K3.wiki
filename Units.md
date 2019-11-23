@@ -5,6 +5,7 @@ Assets include : [Air Assets](https://github.com/island-rush/K3/wiki/Units#Air-A
 ## Air Assets
 These consist of air to air, air to ground, and air ISR capable units controlled by the JFACC. These units can go over land and water and are limited by both range and fuel consumption which can be augmented by in air refueling and friendly air bases. Air assets CANNOT capture land by itself.
 
+
 <table id="airAssetsTable">
   <tr>
    <!--When a header is clicked, run the sortTable function, with a parameter, 0 for sorting by names, 1 for sorting by country:-->  
@@ -53,7 +54,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Refuels all air assets (not including helicopters) using the refuel menu.</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="400"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="200"></td>
     <td>Tactical Airlift Squadron</td>
     <td>12</td>
     <td>17</td>
@@ -62,7 +63,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Air refuelable from tanker or airfields. Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="400"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="200"></td>
     <td>ISR</td>
     <td>8</td>
     <td>13</td>
@@ -71,15 +72,17 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Air refuelable from tanker or airfields</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="400"></td>
-    <td>Radar Station</td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="200"></td>
+    <td>Radar Station*</td>
     <td>20</td>
     <td>N/A</td>
     <td>N/A</td>
     <td>Fixed ground station capable of detecting land and air units.</td>
-    <td>Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Not able to be placed which contains enemy units, regardless of island ownership. Once placed, cannot be relocated or captured. Can be destroyed by enemy units. No Combat capability. Increases visibility of battlespace.</td>
+    <td>Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Not able to be placed which contains enemy units, regardless of island ownership.</td>
   </tr>
 </table>
+* Once placed, cannot be relocated or captured. Can be destroyed by enemy units. No Combat capability. Increases visibility of battlespace.
+
 
 ## Land Assets
 These consist of all units that walk, roll, or roter across the land. These units are responsible for capturing and holding all territories as well as defending local infrastructures such as air bases, missile sites, and radar stations.
@@ -125,7 +128,7 @@ These consist of all units that walk, roll, or roter across the land. These unit
   * Cost: 11
   * Fuel: 3
   * Movement: 2
-  * Capabilities/Rules: Supports Marine infantry units (see Marine infantry units); capable of flying over land or sea; auto refuels when over land, not refuelable by the tanker, not able to capture land.Able to take off from a A/C Carrier, refueled by carrier.. Refuelable on a transport, however it cannot take off from a transport. Enter and exit a transport from land only. 
+  * Capabilities/Rules: Supports Marine infantry units (see Marine infantry units); capable of flying over land or sea; auto refuels when over land, not refuelable by the tanker, not able to capture land. Able to take off from a A/C Carrier, refueled by carrier. Refuelable on a transport, however it cannot take off from a transport. Enter and exit a transport from land only. 
 
 ## Maritime Assets
 These consist of all units that float on water or submerge under it. These units are responsible for transporting land units, supporting land or air units, or facilitating floating landing strips for aircraft. 
