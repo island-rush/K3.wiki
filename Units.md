@@ -15,7 +15,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <th>Capabilities</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" height="100" width="100"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" width="100"></td>
     <td>Bomber Squadron</td>
     <td>
      <table>
@@ -28,7 +28,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Air refuelable from tanker or airfields</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" width="100"></td>
     <td>Stealth Bomber Squadron</td>
     <td>
      <table>
@@ -41,7 +41,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Air refuelable from tanker or airfields</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" height="100" width="100"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" width="100"></td>
     <td>Stealth Fighter Squadron</td>
     <td>
      <table>
@@ -54,7 +54,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Air refuelable from tanker or airfields</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" height="100" width="100"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" width="100"></td>
     <td>Air Refueling Squadron</td>
     <td>
      <table>
@@ -67,7 +67,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Refuels all air assets (not including helicopters) using the refuel menu.</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100"></td>
     <td>Tactical Airlift Squadron</td>
     <td>
      <table>
@@ -80,7 +80,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Air refuelable from tanker or airfields. Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100"></td>
     <td>ISR</td>
     <td>
      <table>
@@ -93,7 +93,7 @@ These consist of air to air, air to ground, and air ISR capable units controlled
     <td>Air refuelable from tanker or airfields</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"></td>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100"></td>
     <td>Radar Station*</td>
     <td>
      <table>
