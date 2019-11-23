@@ -1,4 +1,4 @@
-![Website Image](https://github.com/island-rush/Images/blob/master/K2/WebsiteHomepage.PNG)
+![Website Image](https://github.com/island-rush/Images/blob/master/K3/WebsiteHomepage.PNG)
 
 # This is the landing page for the Island Rush Website.
 
@@ -19,7 +19,7 @@
 * Admins will be given comprehensive instructions on how to facilitate the game prior to the game starting.
   * Course director should coordinate this, to include setting up these accounts / passwords.
   * Most Admin control is simply activating/deactivating the game each day.
-![Activate/Deactivate Switch](https://github.com/island-rush/Images/blob/master/K2/AdminActivateControl.PNG)
+![Activate/Deactivate Switch](https://github.com/island-rush/Images/blob/master/K3/AdminActivateControl.PNG)
 
 ## Troubleshooting
 * Are you still connected to EDU or MissionNet (One may be more reliable than the other.)
