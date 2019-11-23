@@ -5,6 +5,107 @@ Assets include : [Air Assets](https://github.com/island-rush/K3/wiki/Units#Air-A
 ## Air Assets
 These consist of air to air, air to ground, and air ISR capable units controlled by the JFACC. These units can go over land and water and are limited by both range and fuel consumption which can be augmented by in air refueling and friendly air bases. Air assets CANNOT capture land by itself.
 
+<table id="airAssetsTable">
+  <tr>
+   <!--When a header is clicked, run the sortTable function, with a parameter, 0 for sorting by names, 1 for sorting by country:-->  
+    <th>Icon/Symbol</th>
+    <th>Name</th>
+    <th>Statistics</th>
+    <th>Description</th>
+    <th>Capabilities</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Bomber Squadron</td>
+    <td>
+     <table>
+      <tr><th>Cost</th><th>15</th></tr>
+      <tr><th>Fuel</th><th>15</th></tr>
+      <tr><th>Movement</th><th>6</th></tr>
+     </table>
+    </td>
+    <td>Long range attack unit, minimal defensive capabilities</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Stealth Bomber Squadron</td>
+    <td>
+     <table>
+      <tr><th>Cost</th><th>21</th></tr>
+      <tr><th>Fuel</th><th>12</th></tr>
+      <tr><th>Movement</th><th>8</th></tr>
+     </table>
+    </td>
+    <td>Low radar cross section, ranged attack unit, minimal defensive capabilities</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Stealth Fighter Squadron</td>
+    <td>
+     <table>
+      <tr><th>Cost</th><th>18</th></tr>
+      <tr><th>Fuel</th><th>8</th></tr>
+      <tr><th>Movement</th><th>12</th></tr>
+     </table>
+    </td>
+    <td>Low radar cross section, air dominance fighter</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Air Refueling Squadron</td>
+    <td>
+     <table>
+      <tr><th>Cost</th><th>11</th></tr>
+      <tr><th>Fuel</th><th>22</th></tr>
+      <tr><th>Movement</th><th>6</th></tr>
+     </table>
+    </td>
+    <td>Air refueler, no defensive capabilities</td>
+    <td>Refuels all air assets (not including helicopters) using the refuel menu.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Tactical Airlift Squadron</td>
+    <td>
+     <table>
+      <tr><th>Cost</th><th>12</th></tr>
+      <tr><th>Fuel</th><th>17</th></tr>
+      <tr><th>Movement</th><th>7</th></tr>
+     </table>
+    </td>
+    <td>Troop transport, long range, no defensive capabilities</td>
+    <td>Air refuelable from tanker or airfields. Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>ISR</td>
+    <td>
+     <table>
+      <tr><th>Cost</th><th>8</th></tr>
+      <tr><th>Fuel</th><th>13</th></tr>
+      <tr><th>Movement</th><th>7</th></tr>
+     </table>
+    </td>
+    <td>Aircraft reconnaissance platform, no attack or defense values</td>
+    <td>Air refuelable from tanker or airfields</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="100"></td>
+    <td>Radar Station*</td>
+    <td>
+     <table>
+      <tr><th>Cost</th><th>20</th></tr>
+      <tr><th>Fuel</th><th>N/A</th></tr>
+      <tr><th>Movement</th><th>N/A</th></tr>
+     </table>
+    </td>
+    <td>Fixed ground station capable of detecting land and air units.</td>
+    <td>Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Not able to be placed which contains enemy units, regardless of island ownership.</td>
+  </tr>
+</table>
 
 <table id="airAssetsTable">
   <tr>
