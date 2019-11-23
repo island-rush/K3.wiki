@@ -6,17 +6,17 @@ Assets include : [Air Assets](https://github.com/island-rush/K3/wiki/Units#Air-A
 These consist of air to air, air to ground, and air ISR capable units controlled by the JFACC. These units can go over land and water and are limited by both range and fuel consumption which can be augmented by in air refueling and friendly air bases. Air assets CANNOT capture land by itself.
 
 <table id="airAssetsTable">
+  <col width="100">
   <tr>
-   <!--When a header is clicked, run the sortTable function, with a parameter, 0 for sorting by names, 1 for sorting by country:-->  
     <th>Icon/Symbol</th>
-    <th>Name</th>
     <th>Statistics</th>
     <th>Description</th>
     <th>Capabilities</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" width="100"></td>
-    <td>Bomber Squadron</td>
+    <td align="center">
+     <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" width="100">
+     <p>Bomber Squadron</p>
     <td>
      <table>
       <tr><th>Cost</th><th>15</th></tr>
@@ -25,11 +25,15 @@ These consist of air to air, air to ground, and air ISR capable units controlled
      </table>
     </td>
     <td>Long range attack unit, minimal defensive capabilities</td>
-    <td>Air refuelable from tanker or airfields</td>
+    <td>
+     Air refuelable from Tankers or Air Fields
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" width="100"></td>
-    <td>Stealth Bomber Squadron</td>
+    <td align="center">
+     <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" width="100">
+     <p>Stealth Bomber Squadron</p>
+    </td>
     <td>
      <table>
       <tr><th>Cost</th><th>21</th></tr>
@@ -38,11 +42,15 @@ These consist of air to air, air to ground, and air ISR capable units controlled
      </table>
     </td>
     <td>Low radar cross section, ranged attack unit, minimal defensive capabilities</td>
-    <td>Air refuelable from tanker or airfields</td>
+    <td>
+     Air refuelable from Tankers or Air Fields
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" width="100"></td>
-    <td>Stealth Fighter Squadron</td>
+    <td align="center">
+     <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" width="100">
+     <p>Stealth Fighter Squadron</p>
+    </td>
     <td>
      <table>
       <tr><th>Cost</th><th>18</th></tr>
@@ -51,11 +59,15 @@ These consist of air to air, air to ground, and air ISR capable units controlled
      </table>
     </td>
     <td>Low radar cross section, air dominance fighter</td>
-    <td>Air refuelable from tanker or airfields</td>
+    <td>
+     Air refuelable from Tankers or Air Fields
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" width="100"></td>
-    <td>Air Refueling Squadron</td>
+    <td align="center">
+     <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" width="100">
+     <p>Air Refueling Squadron</p>
+    </td>
     <td>
      <table>
       <tr><th>Cost</th><th>11</th></tr>
@@ -64,11 +76,16 @@ These consist of air to air, air to ground, and air ISR capable units controlled
      </table>
     </td>
     <td>Air refueler, no defensive capabilities</td>
-    <td>Refuels all air assets (not including helicopters) using the refuel menu.</td>
+    <td>
+     <li>Refuels all air assets (excluding helicopters)</li>
+     <li>Performed by using the refuel menu</li>
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100"></td>
-    <td>Tactical Airlift Squadron</td>
+    <td align="center">
+     <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100">
+     <p>Tactical Airlift Squadron</p>
+    </td>
     <td>
      <table>
       <tr><th>Cost</th><th>12</th></tr>
@@ -77,11 +94,17 @@ These consist of air to air, air to ground, and air ISR capable units controlled
      </table>
     </td>
     <td>Troop transport, long range, no defensive capabilities</td>
-    <td>Air refuelable from tanker or airfields. Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.</td>
+    <td>
+     <li>Air refuelable from Tankers or Air Fields</li>
+     <li>Transports one Marine Infantry Platoon OR one Army Infantry Platoon</li>
+     <li>Only able to open cargo bay on Air Fields to allow troops to enter/exit</li>
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100"></td>
-    <td>ISR</td>
+    <td align="center">
+     <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100">
+     <p>ISR</p>
+    </td>
     <td>
      <table>
       <tr><th>Cost</th><th>8</th></tr>
@@ -90,11 +113,15 @@ These consist of air to air, air to ground, and air ISR capable units controlled
      </table>
     </td>
     <td>Aircraft reconnaissance platform, no attack or defense values</td>
-    <td>Air refuelable from tanker or airfields</td>
+    <td>
+     Air refuelable from Tankers or Air Fields
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100"></td>
-    <td>Radar Station*</td>
+    <td align="center">
+     <img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" width="100">
+     <p>Radar Station*</p>
+    </td>
     <td>
      <table>
       <tr><th>Cost</th><th>20</th></tr>
@@ -103,86 +130,15 @@ These consist of air to air, air to ground, and air ISR capable units controlled
      </table>
     </td>
     <td>Fixed ground station capable of detecting land and air units.</td>
-    <td>Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Not able to be placed which contains enemy units, regardless of island ownership.</td>
+    <td>
+     <li>Must be placed on area where command post is controlled</li>
+     <li>Player must own the hex it is to be placed on</li>
+     <li>Cannot be placed on any hex containing enemy units</li>
+     <li>Once placed, cannot be relocated or captured</li>
+     <li>Has no combat capability but can be destroyed by enemy units</li>
+    </td>
   </tr>
 </table>
-
-<table id="airAssetsTable">
-  <tr>
-   <!--When a header is clicked, run the sortTable function, with a parameter, 0 for sorting by names, 1 for sorting by country:-->  
-    <th>Icon</th>
-    <th>Name</th>
-    <th>Cost</th>
-    <th>Fuel</th>
-    <th>Movement</th>
-    <th>Description</th>
-    <th>Capabilities</th>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/bomber.png" alt="TransportPiece" height="100" width="100"></td>
-    <td>Bomber Squadron</td>
-    <td>15</td>
-    <td>15</td>
-    <td>6</td>
-    <td>Long range attack unit, minimal defensive capabilities</td>
-    <td>Air refuelable from tanker or airfields</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/stealthBomber.png" alt="TransportPiece" height="100" width="100"></td>
-    <td>Stealth Bomber Squadron</td>
-    <td>21</td>
-    <td>12</td>
-    <td>8</td>
-    <td>Low radar cross section, ranged attack unit, minimal defensive capabilities</td>
-    <td>Air refuelable from tanker or airfields</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/fighter.png" alt="TransportPiece" height="100" width="100"></td>
-    <td>Stealth Fighter Squadron</td>
-    <td>18</td>
-    <td>8</td>
-    <td>12</td>
-    <td>Low radar cross section, air dominance fighter</td>
-    <td>Air refuelable from tanker or airfields</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/tanker.png" alt="TransportPiece" height="100" width="100"></td>
-    <td>Air Refueling Squadron</td>
-    <td>11</td>
-    <td>22</td>
-    <td>6</td>
-    <td>Air refueler, no defensive capabilities</td>
-    <td>Refuels all air assets (not including helicopters) using the refuel menu.</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="200"></td>
-    <td>Tactical Airlift Squadron</td>
-    <td>12</td>
-    <td>17</td>
-    <td>7</td>
-    <td>Troop transport, long range, no defensive capabilities</td>
-    <td>Air refuelable from tanker or airfields. Can Transport one Marine infantry platoon OR one Army infantry platoon. Able to open up the cargo bay, have troops enter and exit on airfields only.</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="200"></td>
-    <td>ISR</td>
-    <td>8</td>
-    <td>13</td>
-    <td>7</td>
-    <td>Aircraft reconnaissance platform, no attack or defense values</td>
-    <td>Air refuelable from tanker or airfields</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/island-rush/Images/blob/master/K3/unitImages/radar.png" alt="TransportPiece" height="100" width="200"></td>
-    <td>Radar Station*</td>
-    <td>20</td>
-    <td>N/A</td>
-    <td>N/A</td>
-    <td>Fixed ground station capable of detecting land and air units.</td>
-    <td>Must be placed in an area where the player controls the command post as well as the hex it  will be placed in. Not able to be placed which contains enemy units, regardless of island ownership.</td>
-  </tr>
-</table>
-* Once placed, cannot be relocated or captured. Can be destroyed by enemy units. No Combat capability. Increases visibility of battlespace.
 
 
 ## Land Assets
