@@ -151,10 +151,10 @@ These options are non conventional and are used across the domains. The capabili
 </table>
 
 ## Humanitarian 
-Disaster relief that must be initiated by news alert. News alert will describe disaster and indicate what level investment will provide relief. Investment will garner returns for supporting team after 3 turns. (9 rounds)
-Lvl 1 disaster requires 6 reinforcement point investment and returns 15 points three turns later.
-Lvl 2 disaster requires 10 reinforcement point investment and returns 22 points three turns later.
-Lvl 3 disaster requires 16 reinforcement point investment and returns 35 points three turns later.
+Disaster relief that must be initiated by news alert. News alert will describe disaster and indicate what level investment will provide relief. Investment will garner returns for supporting team after 3 turns. (9 rounds) 
+* Lvl 1 disaster requires 6 reinforcement point investment and returns 15 points three turns later. 
+* Lvl 2 disaster requires 10 reinforcement point investment and returns 22 points three turns later. 
+* Lvl 3 disaster requires 16 reinforcement point investment and returns 35 points three turns later. 
    
 ## Unconventional
 <table id="unconventionalTable">
