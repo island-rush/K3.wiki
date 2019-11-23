@@ -29,7 +29,7 @@
   * [Air Assets](https://github.com/island-rush/K3/wiki/units#air-assets)
   * [Land Assets](https://github.com/island-rush/K3/wiki/units#land-assets)
   * [SOF Assets](https://github.com/island-rush/K3/wiki/units#sof-assets)
-  * [Speciality Assets](https://github.com/island-rush/K3/wiki/units#speciality-groups)
+  * [Speciality Groups](https://github.com/island-rush/K3/wiki/units#specialty-groups)
   * TODO: Add Links
 * [Capabilities](https://github.com/island-rush/K3/wiki/capabilities)
   * [Cyber](https://github.com/island-rush/K3/wiki/capabilities#cyber)
