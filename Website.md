@@ -6,13 +6,31 @@
 * This page also has an option to see a list of troubleshooting techniques. 
 * The last available page to view shows the list of creators. (need to add...)
 
-## Logging in.
+## Logging in
 
 * To log in, type in your section number (ex: M1A1) and teacher's last name.
 * If you are a commander, please select your corresponding option in the bottom section.
   * Note: Only 1 commander can be logged in at 1 time, remember to Log Out when completed for the day.
   * All log in attempts are recorded by the server.
   * If you did not log out, the game must be deactivated by the admin/teacher to reset.
+
+## Commander Roles
+
+* COCOM Combatant Commander
+  * Final approval authority for all operations in the AO.
+  * Resolves all inter component disputes, especially concerning joint operations planning disagreements
+* JFACC Joint Forces Air Component Commander
+  * Commander responsible for the control, purchase and coordination of use for all Air Assets in theater
+  * Advises COCOM on air component matters and capabilities in joint operations
+* JFLCC Joint Forces Land Component Commander
+  * Commander responsible for the control, purchase and coordination of use for all land Assets in theater
+  * Advises COCOM on land component matters and capabilities in joint operations
+* JFMCC Joint Forces Maritime Component Commander
+  * Commander responsible for the control, purchase and coordination of use for all Maritime Assets in theater
+  * Advises COCOM on maritime component matters and capabilities in joint operations
+* JFSOCC Joint Force Special Operations Component Commander
+  * Commander responsible for the control, purchase and coordination of use for all Special Operations Assets in theater
+  * Advises COCOM on special operations component matters and capabilities in joint operations
 
 ## Admin Login
 

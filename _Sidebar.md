@@ -6,6 +6,7 @@
   * [Objectives](https://github.com/island-rush/K3/wiki/Scenario#objectives)
 * [Website](https://github.com/island-rush/K3/wiki/website)
   * [Logging In](https://github.com/island-rush/K3/wiki/Website#logging-in)
+  * [Commander Roles](https://github.com/island-rush/K3/wiki/Website#commander-Roles)
   * [Troubleshooting](https://github.com/island-rush/K3/wiki/Website#troubleshooting)
 * [Gameboard](https://github.com/island-rush/K3/wiki/gameboard)
   * [Main Map](https://github.com/island-rush/K3/wiki/Gameboard#main-map)
