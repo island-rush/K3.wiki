@@ -21,6 +21,7 @@
     * [Execute the Plan](https://github.com/island-rush/K3/wiki/Gameplay#execute-the-plan)
     * [Place Reinforcements](https://github.com/island-rush/K3/wiki/Gameplay#place-reinforcements)
   * [Movements](https://github.com/island-rush/K3/wiki/Gameplay#movements)
+  * [Boarding](https://github.com/island-rush/K3/wiki/Gameplay#boarding)
   * [Fuel](https://github.com/island-rush/K3/wiki/Gameplay#fuel)
   * [Capturing Land](https://github.com/island-rush/K3/wiki/Gameplay#capturing-land)
   * [Bombardment](https://github.com/island-rush/K3/wiki/Gameplay#bombardment-destroyer)
