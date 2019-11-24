@@ -37,6 +37,9 @@ Radars: Only unit that can be placed on any hex of any island that you currently
 ## Movement
 Click on the hex that has the unit you wish to move. Now click on the piece in the bottom left hand corner window where it is shown. Now click on the highlighted hexes around your unit to plan the path your unit will take. Repeat this process for all pieces you wish to move.
 
+## Boarding 
+This occurs when the Sea transport/C-130/Air Transport as well as the piece that will be placed inside, are both in the same hex. The piece that will be transporting the other unit will need to be “opened” for this function to happen. Click the transportation piece and click open on the box at the bottom left. 
+
 ## Fuel
 Both movement and game rounds depletes fuel by one. A game round with no movement uses one fuel to simulate loitering. Movement also costs one fuel to add to the fuel consumption because moving has a greater consumption rate that just loitering in a hex.
 
