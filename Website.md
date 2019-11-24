@@ -16,19 +16,19 @@
 
 ## Commander Roles
 
-* COCOM Combatant Commander
+* COCOM (Combatant Commander)
   * Final approval authority for all operations in the AO.
   * Resolves all inter component disputes, especially concerning joint operations planning disagreements
-* JFACC Joint Forces Air Component Commander
+* JFACC (Joint Forces Air Component Commander)
   * Commander responsible for the control, purchase and coordination of use for all Air Assets in theater
   * Advises COCOM on air component matters and capabilities in joint operations
-* JFLCC Joint Forces Land Component Commander
+* JFLCC (Joint Forces Land Component Commander)
   * Commander responsible for the control, purchase and coordination of use for all land Assets in theater
   * Advises COCOM on land component matters and capabilities in joint operations
-* JFMCC Joint Forces Maritime Component Commander
+* JFMCC (Joint Forces Maritime Component Commander)
   * Commander responsible for the control, purchase and coordination of use for all Maritime Assets in theater
   * Advises COCOM on maritime component matters and capabilities in joint operations
-* JFSOCC Joint Force Special Operations Component Commander
+* JFSOCC (Joint Force Special Operations Component Commander)
   * Commander responsible for the control, purchase and coordination of use for all Special Operations Assets in theater
   * Advises COCOM on special operations component matters and capabilities in joint operations
 
