@@ -9,14 +9,14 @@ It was created by an MSS team and co-developed by a CS team for a capstone proje
 
 It was developed by CS students at Texas A&M University for a project.
 
-Positions    |Name
+Positions    | Name
 ------------ | -------------
 Project Owner | Spencer Adolph
 Scrum Master | Minhwan Oh
 Developers | David Huarng
-           | Shipeng Yeng
-           | Barret Pickett
-           |Bozhao Zhang
-           |Jonathon Weishuhn
+Developers | Shipeng Yeng
+Developers | Barret Pickett
+Developers |Bozhao Zhang
+Developers |Jonathon Weishuhn
 
 
