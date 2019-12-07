@@ -5,9 +5,7 @@
 
 Island Rush is a military strategy teaching tool/game for use by DFMI at USAFA.
 
-It was created by an MSS team and co-developed by a CS team for a capstone project.
-
-It was developed by CS students at Texas A&M University for a project.
+This is Version 3 and was developed by CS students at Texas A&M University for a project.
 
 Positions    | Name
 ------------ | -------------
