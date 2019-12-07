@@ -9,10 +9,7 @@ It was created by an MSS team and co-developed by a CS team for a capstone proje
 
 It was developed by CS students at Texas A&M University for a project.
 
-Project Owner : Spencer Adolph
-Scrum master : Minhwan Oh
-
-
+Positions    |Name
 ------------ | -------------
 Project Owner | Spencer Adolph
 Scrum Master | Minhwan Oh
