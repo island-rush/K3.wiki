@@ -5,16 +5,12 @@
 
 Island Rush is a military strategy teaching tool/game for use by DFMI at USAFA.
 
-This is Version 3 and was developed by CS students at Texas A&M University for a project.
+This is Version 3 and was started through a USAFA Capstone, continued through an Texas A&M Class, and is now maintained by the following individuals.
 
 Positions    | Name
 ------------ | -------------
 Project Owner | Spencer Adolph
-Scrum Master | Minhwan Oh
-Developers | David Huarng
-Developers | Shipeng Yeng
-Developers | Barret Pickett
-Developers |Bozhao Zhang
-Developers |Jonathon Weishuhn
+Developer | Mitchel Anderson
+Developer | Donny Baker
 
 
